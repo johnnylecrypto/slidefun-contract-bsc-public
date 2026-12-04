@@ -1,0 +1,55 @@
+{
+  "chainId": 4663,
+  "network": "robinhood-mainnet",
+  "canonicalUniswap": true,
+  "migrationTested": true,
+  "note": "Production FeeVault-removed stack 2026-08-13. Replaces Aug 10 QA deploy (FeeVault factory 0x03E2…AEDc).",
+  "deploy": {
+    "deployer": "0x99Bf36a6c66d5ab0BFC7c43C8342f8ecD9AB5754",
+    "startBlock": 35015336,
+    "factoryDeployBlock": 35015428,
+    "factoryDeployTx": "0x2047d1a6458bdea56cb314564b2565e594c0e888eecd007473781f2cab0b9928",
+    "deployedAt": "2026-08-13"
+  },
+  "contracts": {
+    "ProtocolController": "0xFf32F97511d106ea967A25851d149F630E168d74",
+    "PermanentLiquidityLocker": "0xCAb074D3aC9cD7400A379D9e6f2dBC678DDf7AAe",
+    "UniswapV3Migrator": "0x51C4CD5635a7f781E12EA9C06cefdc522Ee84Cc6",
+    "PumpFactoryV1": "0x72C3EaB8F4833Ba4B810754e8E8E4D94C772f5e3"
+  },
+  "protocolFeeRecipient": "0x4D9dB0f4416e9C1ddbD5912310fb906700fA2De1",
+  "uniswap": {
+    "v3Factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+    "positionManager": "0x73991a25c818bf1f1128deaab1492d45638de0d3",
+    "weth": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+    "swapRouter": "0xCaf681a66D020601342297493863E78C959E5cb2",
+    "poolFee": 10000,
+    "tickSpacing": 200
+  },
+  "economics": {
+    "totalSupply": "1000000000000000000000000000",
+    "bondingCurveAmount": "800000000000000000000000000",
+    "liquidityAllocation": "200000000000000000000000000",
+    "graduationEthThreshold": "3000000000000000000",
+    "creationFee": "1",
+    "tradeFeeBps": 80,
+    "toDexLiquidityBps": 9500,
+    "ethOffset": "1000000000000000000",
+    "tokenOffset": "266666666666666666666666666",
+    "endMarketCapEth": "15000000000000000000",
+    "terminalSqrtPriceX96": "646895238060830617511325894307352"
+  },
+  "governance": {
+    "roles": {
+      "owner": "DEFAULT_ADMIN_ROLE on ProtocolController and PermanentLiquidityLocker; rescueStuckEth",
+      "dev": "DEV_ROLE + PAUSER_ROLE on ProtocolController"
+    },
+    "admin": "0x792d787b6Bd6bB72231A08212D281f3Ac595B3c7",
+    "dev": "0x99Bf36a6c66d5ab0BFC7c43C8342f8ecD9AB5754",
+    "mutableViaController": ["creationFee", "tradeFeeBps", "graduationEthThreshold", "pause", "protocolFeeRecipient"],
+    "ownerOnly": ["setProtocolFeeRecipient", "grantRevokeRoles", "collectFees on PermanentLiquidityLocker", "rescueStuckEth on stuck curves"],
+    "immutablePerToken": ["tradeFeeBps", "graduationEthThreshold", "ethOffset", "terminalSqrtPriceX96"],
+    "immutableGlobal": ["toDexLiquidityBps", "supplyAllocations", "uniswapPoolFee"],
+    "removed": ["claimProtocolFees", "setFactory on FeeVault"]
+  }
+}

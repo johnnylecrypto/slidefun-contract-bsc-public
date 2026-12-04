@@ -1,0 +1,23 @@
+{
+  "_comment": "Copy to config/configure-update.json after deploy. Set enabled=true only for actions you want. Signer must hold the required role (see signerRole).",
+  "chainId": 46630,
+  "network": "robinhood-testnet",
+  "signerRole": "dev",
+  "contracts": {
+    "protocolController": "0x0000000000000000000000000000000000000000"
+  },
+  "controller": {
+    "pause": { "enabled": false },
+    "unpause": { "enabled": false },
+    "setCreationFee": { "enabled": false, "valueWei": "1000000000000000" },
+    "setTradeFeeBps": { "enabled": false, "value": 100 },
+    "setGraduationEthThreshold": { "enabled": false, "valueWei": "50000000000000000" },
+    "setProtocolFeeRecipient": { "enabled": false, "address": "0x0000000000000000000000000000000000000000" }
+  },
+  "roles": {
+    "grantDevRole": { "enabled": false, "address": "0x0000000000000000000000000000000000000000" },
+    "revokeDevRole": { "enabled": false, "address": "0x0000000000000000000000000000000000000000" },
+    "grantPauserRole": { "enabled": false, "address": "0x0000000000000000000000000000000000000000" },
+    "revokePauserRole": { "enabled": false, "address": "0x0000000000000000000000000000000000000000" }
+  }
+}

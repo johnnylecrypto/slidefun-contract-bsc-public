@@ -1,0 +1,28 @@
+{
+  "_comment": "Copy to config/configure.json, fill addresses and numbers, then deploy. PRIVATE_KEY stays in .env only.",
+  "chainId": 46630,
+  "network": "robinhood-testnet",
+  "wallets": {
+    "owner": "0x0000000000000000000000000000000000000000",
+    "dev": "0x0000000000000000000000000000000000000000",
+    "protocolFeeRecipient": "0x0000000000000000000000000000000000000000"
+  },
+  "uniswap": {
+    "v3Factory": "0x0000000000000000000000000000000000000000",
+    "positionManager": "0x0000000000000000000000000000000000000000",
+    "weth": "0x0000000000000000000000000000000000000000",
+    "swapRouter": "0x0000000000000000000000000000000000000000",
+    "poolFee": 10000
+  },
+  "protocol": {
+    "creationFeeWei": "1000000000000000",
+    "tradeFeeBps": 100,
+    "graduationEthThresholdWei": "3000000000000000000",
+    "startPaused": false
+  },
+  "deploy": {
+    "canonicalUniswap": false,
+    "writeManifest": true,
+    "manifestPath": "deployments/46630.json"
+  }
+}

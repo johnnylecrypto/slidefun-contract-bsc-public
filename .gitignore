@@ -1,0 +1,26 @@
+# Compiler
+cache/
+out/
+
+# Foundry
+broadcast/
+deployments/local/
+
+# Env
+.env
+.env.*
+
+# Local deploy configs (fill from *.example.json)
+config/configure.json
+config/configure-update.json
+# Vercel build output
+dist-admin/
+tools/admin-app/dist/
+tools/admin-app/node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

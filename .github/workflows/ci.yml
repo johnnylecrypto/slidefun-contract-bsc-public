@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+
+      - name: Format check
+        run: forge fmt --check
+
+      - name: Build
+        run: forge build
+
+      - name: Test
+        run: forge test --no-match-path 'test/fork/*'
+
+      - name: Economics script
+        run: forge script script/ComputeEconomics.s.sol:ComputeEconomics -vv
+
+  # Migration only touches real Uniswap contracts on a fork, so this is the only job that can
+  # catch a broken migrate(). Releases must be gated on it.
+  fork:
+    runs-on: ubuntu-latest
+    env:
+      BSC_RPC_URL: ${{ secrets.BSC_RPC_URL }}
+      FORK_BLOCK: ${{ vars.FORK_BLOCK }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+
+      # test/fork/Testnet*Smoke.t.sol run against already-deployed addresses and are exercised
+      # manually after a redeploy, so they are not part of this job.
+      - name: Fork migration test (BSC mainnet, PancakeSwap V3)
+        run: forge test --match-path 'test/fork/UniswapV3Migration.t.sol' -vv
+
+      # Testnet uses a different PancakeSwap position manager; FORK_BLOCK is mainnet-only.
+      - name: Fork migration test (BSC testnet, PancakeSwap V3)
+        run: forge test --match-path 'test/fork/UniswapV3Migration.t.sol' -vv
+        env:
+          BSC_RPC_URL: bsc_testnet
+          FORK_BLOCK: "0"

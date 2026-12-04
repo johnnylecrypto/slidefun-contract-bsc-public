@@ -1,0 +1,28 @@
+{
+  "_comment": "BSC mainnet (56), PancakeSwap V3. PROPOSAL 2026-11-19: USD-parity with Robinhood mainnet ON-CHAIN values (controller 0xFf32...8d74: creationFee 0.0005 ETH, tradeFeeBps 80, graduation 3 ETH). Chainlink BNB/USD 588.56, ETH/USD 1796.74. Graduation 3 ETH (~$5,390) -> 9 BNB (~$5,297). Creation 0.0005 ETH (~$0.90) -> raised to 0.0017 BNB (~$1.00) per request. Fees in bps unchanged. Wallets reuse RH mainnet roles - CONFIRM before deploy.",
+  "chainId": 56,
+  "network": "bsc-mainnet",
+  "wallets": {
+    "owner": "0x792d787b6Bd6bB72231A08212D281f3Ac595B3c7",
+    "dev": "0x99Bf36a6c66d5ab0BFC7c43C8342f8ecD9AB5754",
+    "protocolFeeRecipient": "0x4D9dB0f4416e9C1ddbD5912310fb906700fA2De1"
+  },
+  "uniswap": {
+    "v3Factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+    "positionManager": "0x46A15B0b27311cedF172AB29E4f4766fbE7F4364",
+    "weth": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "swapRouter": "0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
+    "poolFee": 10000
+  },
+  "protocol": {
+    "creationFeeWei": "1700000000000000",
+    "tradeFeeBps": 80,
+    "graduationEthThresholdWei": "9000000000000000000",
+    "startPaused": false
+  },
+  "deploy": {
+    "canonicalUniswap": true,
+    "writeManifest": true,
+    "manifestPath": "deployments/56.json"
+  }
+}

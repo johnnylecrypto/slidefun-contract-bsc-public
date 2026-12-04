@@ -1,0 +1,28 @@
+{
+  "_comment": "BSC testnet (97), PancakeSwap V3. Copy to config/configure.json before deploy. 'weth' = WBNB; all *Wei / Eth amounts are in BNB. NOTE: testnet NonfungiblePositionManager differs from mainnet.",
+  "chainId": 97,
+  "network": "bsc-testnet",
+  "wallets": {
+    "owner": "0x0000000000000000000000000000000000000000",
+    "dev": "0x0000000000000000000000000000000000000000",
+    "protocolFeeRecipient": "0x0000000000000000000000000000000000000000"
+  },
+  "uniswap": {
+    "v3Factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+    "positionManager": "0x427bF5b37357632377eCbEC9de3626C71A5396c1",
+    "weth": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+    "swapRouter": "0x9a489505a00cE272eAa5e07Dba6491314CaE3796",
+    "poolFee": 10000
+  },
+  "protocol": {
+    "creationFeeWei": "1000000000000000",
+    "tradeFeeBps": 100,
+    "graduationEthThresholdWei": "50000000000000000",
+    "startPaused": false
+  },
+  "deploy": {
+    "canonicalUniswap": true,
+    "writeManifest": true,
+    "manifestPath": "deployments/97.json"
+  }
+}

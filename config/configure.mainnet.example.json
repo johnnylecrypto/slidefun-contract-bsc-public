@@ -1,0 +1,28 @@
+{
+  "_comment": "Robinhood mainnet (4663). Copy to config/configure.json before deploy.",
+  "chainId": 4663,
+  "network": "robinhood-mainnet",
+  "wallets": {
+    "owner": "0x792d787b6Bd6bB72231A08212D281f3Ac595B3c7",
+    "dev": "0x99Bf36a6c66d5ab0BFC7c43C8342f8ecD9AB5754",
+    "protocolFeeRecipient": "0x4D9dB0f4416e9C1ddbD5912310fb906700fA2De1"
+  },
+  "uniswap": {
+    "v3Factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+    "positionManager": "0x73991a25c818bf1f1128deaab1492d45638de0d3",
+    "weth": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+    "swapRouter": "0xCaf681a66D020601342297493863E78C959E5cb2",
+    "poolFee": 10000
+  },
+  "protocol": {
+    "creationFeeWei": "1",
+    "tradeFeeBps": 80,
+    "graduationEthThresholdWei": "3000000000000000000",
+    "startPaused": false
+  },
+  "deploy": {
+    "canonicalUniswap": true,
+    "writeManifest": true,
+    "manifestPath": "deployments/4663.json"
+  }
+}

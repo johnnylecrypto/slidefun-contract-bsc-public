@@ -1,0 +1,28 @@
+{
+  "_comment": "BSC testnet (97), PancakeSwap V3. Live deploy config. weth = WBNB; amounts in BNB.",
+  "chainId": 97,
+  "network": "bsc-testnet",
+  "wallets": {
+    "owner": "0x861126146cf0F2A200903B3a333E06C10bBD150d",
+    "dev": "0x861126146cf0F2A200903B3a333E06C10bBD150d",
+    "protocolFeeRecipient": "0x861126146cf0F2A200903B3a333E06C10bBD150d"
+  },
+  "uniswap": {
+    "v3Factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+    "positionManager": "0x427bF5b37357632377eCbEC9de3626C71A5396c1",
+    "weth": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+    "swapRouter": "0x9a489505a00cE272eAa5e07Dba6491314CaE3796",
+    "poolFee": 10000
+  },
+  "protocol": {
+    "creationFeeWei": "1000000000000000",
+    "tradeFeeBps": 100,
+    "graduationEthThresholdWei": "5000000000000000",
+    "startPaused": false
+  },
+  "deploy": {
+    "canonicalUniswap": true,
+    "writeManifest": true,
+    "manifestPath": "deployments/97.json"
+  }
+}

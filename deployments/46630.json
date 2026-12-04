@@ -1,0 +1,73 @@
+{
+  "chainId": 46630,
+  "network": "robinhood-testnet",
+  "canonicalUniswap": false,
+  "migrationTested": false,
+  "version": "1.2.0-audit-remediation",
+  "gitCommit": "2b877c4872594854b28b89a23610f16e39e31018",
+  "deployBlock": 96593495,
+  "deployTxHash": "0xbf61e3362b1b77d429b46d1888efb5dcec1ae4567d2844d6debd9366c5abd1fe",
+  "deployer": "0xA90B2bB7C3a9c4F206ed0f96526C773f67AAC921",
+  "contracts": {
+    "ProtocolController": "0xcCE1DeB5c96aD48c8661756615d7290f64c3eAa0",
+    "FeeVault": "0xf242e6ad8CBde8154ae781C3C74a3b79E0014a0e",
+    "PermanentLiquidityLocker": "0x3AA4620cdA4e0Cd9fEd2eaD403B4D7d64e77DD98",
+    "UniswapV3Migrator": "0x515EAD22bF550ce943453D34ED5bb92567A5358A",
+    "PumpFactoryV1": "0x304958C020A6d47a6d23aEe1aad7DcD82e3A0828"
+  },
+  "deployBlocks": {
+    "ProtocolController": 96593495,
+    "FeeVault": 96593495,
+    "PermanentLiquidityLocker": 96593495,
+    "UniswapV3Migrator": 96593496,
+    "PumpFactoryV1": 96593497
+  },
+  "deployTxs": {
+    "ProtocolController": "0xbf61e3362b1b77d429b46d1888efb5dcec1ae4567d2844d6debd9366c5abd1fe",
+    "FeeVault": "0xeb121954c857caf3a9d821ca88ba5adfad6aa08e5bb06f63e5f485e3986e8d37",
+    "PermanentLiquidityLocker": "0x4768528ef7a65a51561b7d3695bfb99ce38cbd83ce31834b359e7bd8f6aba45e",
+    "UniswapV3Migrator": "0x4ab6adf4de18fb72faa19e039ce0e1d795115b8a291035bcffe1bbb9f5251fdf",
+    "PumpFactoryV1": "0xac14dc8808bc884a602223f90d0b4add98da7ea06fb719d14c45d6b9e7d4b417",
+    "setGraduationEthThreshold": "0x46e0f7000b424e55117286421982a30eccf168c5ea5675a940c3f4ca3c6bdfbf",
+    "feeVaultSetFactory": "0x55aa4700095507c079fa8270536a876b5ff7a2465b5a04a196996affae86ba29",
+    "migratorSetFactory": "0xe78e3b5b6e13ca19402ce47600860c23c52621b0d9eacc86322aac33f624d68e"
+  },
+  "uniswap": {
+    "v3Factory": "0xdf9e3D6ffaC4513dD7b053212bbECcbCD15ec932",
+    "positionManager": "0xFFe6CFc4f759b65f9B62c9D05A9E21a78cE93e12",
+    "weth": "0x7943e237c7F95DA44E0301572D358911207852Fa",
+    "swapRouter": "0xb79cB26e90EBBD9bC02c75267c9a86dBa1AFedB7"
+  },
+  "economics": {
+    "totalSupply": "1000000000000000000000000000",
+    "bondingCurveAmount": "800000000000000000000000000",
+    "liquidityAllocation": "200000000000000000000000000",
+    "graduationEthThreshold": "50000000000000000",
+    "creationFee": "1000000000000000",
+    "tradeFeeBps": 100,
+    "maxTradeFeeBps": 1000,
+    "toDexLiquidityBps": 9500,
+    "ethOffset": "16666666666666666",
+    "tokenOffset": "266666666666666666666666666",
+    "endMarketCapEth": "250000000000000000",
+    "terminalSqrtPriceX96": "5010828967500958623728276031392126",
+    "migrationSqrtPriceToleranceBps": 50,
+    "migrationMintSlippageBps": 50,
+    "rescueDelaySeconds": 2592000
+  },
+  "governance": {
+    "roles": {
+      "owner": "DEFAULT_ADMIN_ROLE on ProtocolController, FeeVault, PermanentLiquidityLocker; rescueStuckEth",
+      "dev": "DEV_ROLE + PAUSER_ROLE on ProtocolController"
+    },
+    "mutableViaController": ["creationFee", "tradeFeeBps (max 1000)", "graduationEthThreshold", "pause"],
+    "ownerOnly": ["setProtocolFeeRecipient", "claimProtocolFees", "grantRevokeRoles", "collectFees on PermanentLiquidityLocker", "rescueStuckEth on stuck curves"],
+    "immutablePerToken": ["tradeFeeBps", "graduationEthThreshold", "ethOffset", "terminalSqrtPriceX96"],
+    "immutableGlobal": ["toDexLiquidityBps", "supplyAllocations", "uniswapPoolFee"]
+  },
+  "supersedes": {
+    "note": "Previous testnet stacks are obsolete. Do not index old factories.",
+    "oldFactory": "0xf8aC173F0531E5f890d51891DF6ED202f34Af913",
+    "olderFactory": "0x8C21Bc45a56BE164b70C297035cf4241c1750b41"
+  }
+}

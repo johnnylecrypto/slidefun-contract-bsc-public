@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "admin-app", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev", "--prefix", "tools/admin-app"], "port": 5173}
+  ]
+}

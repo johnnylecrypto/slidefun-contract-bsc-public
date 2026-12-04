@@ -1,0 +1,10 @@
+# Foundry artifacts (root only — do not match tools/admin-app/src/lib)
+/lib/
+/out/
+/cache/
+/broadcast/
+.git/
+.env
+.env.*
+config/configure.json
+config/configure-update.json

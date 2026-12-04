@@ -1,0 +1,63 @@
+{
+  "chainId": 97,
+  "network": "bsc-testnet",
+  "dex": "PancakeSwap V3",
+  "canonicalUniswap": true,
+  "migrationTested": true,
+  "note": "BSC testnet deploy, PancakeSwap V3 migrator (slot0 feeProtocol uint32 + pancakeV3SwapCallback). Uncommitted working tree on top of 13389e0.",
+  "deploy": {
+    "deployer": "0x861126146cf0F2A200903B3a333E06C10bBD150d",
+    "startBlock": 143608682,
+    "factoryDeployBlock": 143608707,
+    "factoryDeployTx": "0xc1cfae7a664c6c13cc5d3bd86a04b2dc81a04e7ed57088563c705179f70cec23",
+    "deployedAt": "2026-11-19"
+  },
+  "contracts": {
+    "ProtocolController": "0x1CAB08845C50dbb7855818816f948b11246C6a33",
+    "PermanentLiquidityLocker": "0x4482b02d5b67DcBe58Eefd893fb1470f1d4525aA",
+    "UniswapV3Migrator": "0x45b474A7C349e0a61B8180659DA34B5cb234CC2B",
+    "PumpFactoryV1": "0x9817a1a838b35e69F8AFBc66C1b26516D898083D"
+  },
+  "deployBlocks": {
+    "ProtocolController": 143608682,
+    "PermanentLiquidityLocker": 143608690,
+    "UniswapV3Migrator": 143608698,
+    "PumpFactoryV1": 143608707
+  },
+  "deployTxs": {
+    "ProtocolController": "0x6255fe1518c1e86441d129e782b13e7e792af8ae0e5af6a1d0079de10c582dc7",
+    "PermanentLiquidityLocker": "0xd218b107e2af56525081725ffb5e5296ebad651aaf679913188dd002fcb3c3fd",
+    "UniswapV3Migrator": "0xe6906ac4a331f94168badea5b530937cd442cb9ddf475ce93abe11af02f096df",
+    "PumpFactoryV1": "0xc1cfae7a664c6c13cc5d3bd86a04b2dc81a04e7ed57088563c705179f70cec23"
+  },
+  "protocolFeeRecipient": "0x861126146cf0F2A200903B3a333E06C10bBD150d",
+  "uniswap": {
+    "v3Factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+    "positionManager": "0x427bF5b37357632377eCbEC9de3626C71A5396c1",
+    "weth": "0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd",
+    "swapRouter": "0x9a489505a00cE272eAa5e07Dba6491314CaE3796",
+    "poolFee": 10000,
+    "tickSpacing": 200
+  },
+  "governance": {
+    "admin": "0x861126146cf0F2A200903B3a333E06C10bBD150d",
+    "dev": "0x861126146cf0F2A200903B3a333E06C10bBD150d"
+  },
+  "explorer": "https://testnet.bscscan.com",
+  "protocol": {
+    "creationFeeWei": "1000000000000000",
+    "tradeFeeBps": 100,
+    "graduationEthThresholdWei": "50000000000000000",
+    "note": "Deployed with graduation 0.005 BNB for the smoke test, then set to 0.05 BNB (tx 0x15d2db132cf972cfc573c47f6daa7b83898e38765573c88937b07ce7bc54fc88)."
+  },
+  "smokeTest": {
+    "token": "0xBfc1740cfA74d11beB27b94E980391A89f60bD7c",
+    "curve": "0x891E51a3DEafa6a08DAFefC41c7d16eDD3db775E",
+    "pool": "0xb19841DD6e619F8edF590F675bE040082C337D99",
+    "positionId": 41407,
+    "createTx": "0xf264a198d25b4df1642682d965e71d5535c738ab07209bc4b478cedd91f03ce8",
+    "buyTx": "0x86250078942828834e2bb55b106c9bd710e86f5b703d04a1665d1714be90af0e",
+    "migrateTx": "0x252d99dafc2cf98ead3cd3e46aacd3bb9a2c45e6f2f711be24ced45148783905",
+    "migrateGasUsed": 5592402
+  }
+}

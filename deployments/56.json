@@ -1,0 +1,51 @@
+{
+  "chainId": 56,
+  "network": "bsc-mainnet",
+  "dex": "PancakeSwap V3",
+  "canonicalUniswap": true,
+  "deploy": {
+    "deployer": "0x1C6fE72C5d64F87E9d7b2D2242cC74ce841390ad",
+    "startBlock": 134803705,
+    "factoryDeployBlock": 134803706,
+    "factoryDeployTx": "0x94fd1684837a07cae915788b1258e82986c3abd4e9f4b0313d9018f84f84e162",
+    "deployedAt": "2026-11-21"
+  },
+  "contracts": {
+    "ProtocolController": "0xF2bB367AeB7aa06B9cf851035519C305A9dB2992",
+    "PermanentLiquidityLocker": "0x98EFf0DCF5711eF17aEaa7B7440130fcd54F2D50",
+    "UniswapV3Migrator": "0xacfEbEbeD2B9ED1C86dEdb009DBFD28908412Cee",
+    "PumpFactoryV1": "0xd13947A7809cf2403a56Ec7a3f64cFfd9f66a413"
+  },
+  "deployBlocks": {
+    "ProtocolController": 134803705,
+    "PermanentLiquidityLocker": 134803705,
+    "UniswapV3Migrator": 134803706,
+    "PumpFactoryV1": 134803706
+  },
+  "deployTxs": {
+    "ProtocolController": "0xde2b88c307fc8747c12270e12f0c7ddc1d8b13a0b3f20661e89058f4f6663da5",
+    "PermanentLiquidityLocker": "0x74d89abc2197ea7f696189a09be3e10fffa5b765f7da7dede90e0db732cf4aca",
+    "UniswapV3Migrator": "0x0e072ac68c313897f2b650d38d1a024c42c0c6cb0db33ac250dde9167828ada2",
+    "PumpFactoryV1": "0x94fd1684837a07cae915788b1258e82986c3abd4e9f4b0313d9018f84f84e162"
+  },
+  "protocolFeeRecipient": "0x4D9dB0f4416e9C1ddbD5912310fb906700fA2De1",
+  "uniswap": {
+    "v3Factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+    "positionManager": "0x46A15B0b27311cedF172AB29E4f4766fbE7F4364",
+    "weth": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "swapRouter": "0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
+    "poolFee": 10000,
+    "tickSpacing": 200
+  },
+  "governance": {
+    "admin": "0x792d787b6Bd6bB72231A08212D281f3Ac595B3c7",
+    "dev": "0x99Bf36a6c66d5ab0BFC7c43C8342f8ecD9AB5754"
+  },
+  "explorer": "https://bscscan.com",
+  "protocol": {
+    "creationFeeWei": "1700000000000000",
+    "tradeFeeBps": 80,
+    "graduationEthThresholdWei": "9000000000000000000",
+    "note": "Deployed with contract defaults (0.001 BNB / 100 bps / 3 BNB), then set by dev/owner wallet to these values on 2026-11-21."
+  }
+}
